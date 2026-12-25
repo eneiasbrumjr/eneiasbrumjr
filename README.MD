@@ -31,15 +31,23 @@ Most of my day-to-day work is in private repositories. The public repository bel
 
 ## Certifications
 
-- AWS Certified Solutions Architect – Professional
-- AWS Certified DevOps Engineer – Professional
-- Google Cloud Professional Cloud Architect
-- Certified Kubernetes Administrator (CKA)
-- Certified Kubernetes Application Developer (CKAD)
-- Kubernetes and Cloud Native Associate (KCNA)
+Current:
+
+- Google Cloud Generative AI Leader (2025–2028)
+- Google Cloud Digital Leader (2025–2028)
+
+Previously held:
+
+- AWS Certified Solutions Architect – Professional (2023–2026)
+- AWS Certified DevOps Engineer – Professional (2023–2026)
+- Google Cloud Professional Cloud Architect (2024–2026)
+- Certified Kubernetes Application Developer (CKAD) (2024–2026)
+- Kubernetes and Cloud Native Associate (KCNA) (2024–2026)
 
 ## Connect
 
 [About me](https://infram8.com/eneias) · [LinkedIn](https://www.linkedin.com/in/eneiasbrumjr/) · [ORCID](https://orcid.org/0009-0000-3150-3370) · [Infram8](https://infram8.com)
+
+Short engineering videos: [YouTube](https://www.youtube.com/@eneiaseng) · [Instagram](https://www.instagram.com/eneias.eng/)
 
 Também escrevo e ensino em português (PT-BR).
