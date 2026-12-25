@@ -41,8 +41,10 @@ Previously held:
 - AWS Certified Solutions Architect – Professional (2023–2026)
 - AWS Certified DevOps Engineer – Professional (2023–2026)
 - Google Cloud Professional Cloud Architect (2024–2026)
+- Certified Kubernetes Administrator (CKA) (2022–2025)
 - Certified Kubernetes Application Developer (CKAD) (2024–2026)
 - Kubernetes and Cloud Native Associate (KCNA) (2024–2026)
+- Kubernetes and Cloud Native Security Associate (KCSA) (2024–2026)
 
 ## Connect
 
