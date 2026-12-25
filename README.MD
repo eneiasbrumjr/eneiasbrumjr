@@ -1,26 +1,27 @@
 # Enéias Brum
 
-**Computer Engineer · Cloud Architect · Google Cloud Instructor · Founder of [Infram8](https://infram8.com)**
+**Computer Engineer · Cloud Architect · Google Cloud Authorized Trainer · Founder of [Infram8](https://infram8.com)**
 
-I work on cloud architecture, infrastructure automation, and software systems, with a focus on reliability, security, and cost visibility. My work spans Amazon Web Services (AWS), Google Cloud, Microsoft Azure, and Kubernetes.
+I design and review cloud infrastructure with a focus on reliability, security, and cost visibility, across Amazon Web Services (AWS), Google Cloud, Microsoft Azure, and Kubernetes. I also teach cloud architecture as a Google Cloud Authorized Trainer.
 
-Alongside engineering and teaching, I am pursuing a **master's degree in Urban Infrastructure Systems**. My research interests connect the Internet of Things (IoT), artificial intelligence, low-cost environmental sensing, and urban infrastructure.
+I am completing a **master's degree in Urban Infrastructure Systems** at PUC-Campinas. My dissertation studies urban heat monitoring with low-cost sensor nodes and machine learning for thermal risk analysis.
 
-## Selected public work
+## Public work
 
-| Project | What it contains | Current status |
-| --- | --- | --- |
-| [CloudKube](https://github.com/eneiasbrumjr/cloudkube-eks-terraform-pipeline-enb) | Terraform configuration for Amazon Elastic Kubernetes Service (EKS), networking, managed nodes, access roles, and logging. | Infrastructure baseline. Deployment workflow validation is pending; scope and gaps are documented. |
-| [Recipe API](https://github.com/eneiasbrumjr/recipe-app-api) | A Django REST Framework backend with token authentication, user-scoped recipe data, image uploads, PostgreSQL, and Docker configuration. | Existing implementation with tests in source. Runtime and dependency revalidation are pending. |
+Most of my day-to-day work is in private repositories. The public repository below is reference material that I maintain.
 
-Each repository documents its implementation, setup, and validation status.
+### [CloudKube](https://github.com/eneiasbrumjr/cloudkube-eks-terraform-pipeline-enb): Amazon EKS baseline in Terraform
 
-## Engineering, research, and education
+- **Scope:** custom VPC, private managed node group, core EKS add-ons, IAM Roles for Service Accounts (IRSA), VPC Flow Logs, and a separate bootstrap for remote state and GitHub OIDC roles.
+- **Evidence:** Terraform tests with mocked providers, offline guard tests, and a Trivy scan with no findings at medium severity or above (recorded on 2026-10-23).
+- **Limits:** no live AWS deployment has been validated yet. The repository documents what was run and what was not.
+
+## Areas
 
 - **Engineering:** cloud architecture, infrastructure as code, Kubernetes, delivery automation, observability, and access control.
-- **Research:** environmental monitoring, sensor networks, and intelligent systems for urban infrastructure.
+- **Research:** environmental monitoring, low-cost sensor networks, and intelligent systems for urban infrastructure.
 - **Education:** Google Cloud instruction, mentoring, and technical communication.
-- **Infram8:** the company I founded to work on cloud architecture, security, automation, and technical governance.
+- **Infram8:** the engineering and applied R&D company I founded, working on cloud architecture, security, automation, and embedded and intelligent systems.
 
 ## Tools I work with
 
@@ -30,13 +31,23 @@ Each repository documents its implementation, setup, and validation status.
 
 ## Certifications
 
-- AWS Certified Solutions Architect – Professional
-- AWS Certified DevOps Engineer – Professional
-- Google Cloud Professional Cloud Architect
-- Certified Kubernetes Administrator (CKA)
-- Certified Kubernetes Application Developer (CKAD)
-- Kubernetes and Cloud Native Associate (KCNA)
+Current:
+
+- Google Cloud Generative AI Leader (2025–2028)
+- Google Cloud Digital Leader (2025–2028)
+
+Previously held:
+
+- AWS Certified Solutions Architect – Professional (2023–2026)
+- AWS Certified DevOps Engineer – Professional (2023–2026)
+- Google Cloud Professional Cloud Architect (2024–2026)
+- Certified Kubernetes Application Developer (CKAD) (2024–2026)
+- Kubernetes and Cloud Native Associate (KCNA) (2024–2026)
 
 ## Connect
 
 [About me](https://infram8.com/eneias) · [LinkedIn](https://www.linkedin.com/in/eneiasbrumjr/) · [ORCID](https://orcid.org/0009-0000-3150-3370) · [Infram8](https://infram8.com)
+
+Short engineering videos: [YouTube](https://www.youtube.com/@eneiaseng) · [Instagram](https://www.instagram.com/eneias.eng/)
+
+Também escrevo e ensino em português (PT-BR).
