@@ -15,6 +15,7 @@ Most of my day-to-day work is in private repositories. The public repository bel
 - **Scope:** custom VPC, private managed node group, core EKS add-ons, IAM Roles for Service Accounts (IRSA), VPC Flow Logs, and a separate bootstrap for remote state and GitHub OIDC roles.
 - **Evidence:** Terraform tests with mocked providers, offline guard tests, and a Trivy scan with no findings at medium severity or above (recorded on 2026-10-23).
 - **Limits:** no live AWS deployment has been validated yet. The repository documents what was run and what was not.
+- **Decisions:** [one-page decision records](https://github.com/eneiasbrumjr/cloudkube-eks-terraform-pipeline/tree/main/docs/adr) explain the main defaults, the alternatives and what each one costs, such as private endpoints instead of a NAT gateway.
 
 ## Areas
 
